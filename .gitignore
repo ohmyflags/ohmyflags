@@ -1,0 +1,7 @@
+# binaries
+/ohmyflags
+/ohmyflags.exe
+/dist/
+
+# local user flags — examples keep their own
+/flags.yaml
